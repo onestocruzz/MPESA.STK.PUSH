@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const ref = 'TICKET_' + Date.now();
       
       const handler = PaystackPop.setup({
-        key: 'pk_live_b45d917fc95a0054d552fe009cbe80a906e49ca1', 
+        key: 'pk_live_639ef627c0703f04f9e1ced898b982ab104b9489', 
         email: 'customer@example.com', 
         amount: 10000, 
         currency: 'KES',
